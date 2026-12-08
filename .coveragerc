@@ -1,0 +1,17 @@
+[run]
+relative_files = True
+source =
+    .
+branch = True
+omit =
+    .venv/*
+    tests/*
+    devops/*
+
+[report]
+include =
+    services/usuarios/app/*
+    services/estadisticas/app/*
+
+[xml]
+package_depth = 0

@@ -1,0 +1,2 @@
+6890ad066450240f406fcebac3f54736c7eae3ede38dac749c63606b9acbb154  readme/estado-y-metricas.json
+c311195e365f553d2edd068a9c136fc17525baaabf8e50ef6de41ff58c3f8e8d  readme/resumen-metricas.json
